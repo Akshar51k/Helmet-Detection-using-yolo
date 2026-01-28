@@ -1,0 +1,48 @@
+# =====================
+# Virtual environments
+# =====================
+labelimg_env/
+venv/
+env/
+.venv/
+
+# =====================
+# Datasets
+# =====================
+annotations/
+data/
+frames_output/
+helmet_dataset/
+ssd_dataset/
+violations/
+yolo_dataset/
+runs/
+
+# =====================
+# Model weights
+# =====================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+
+# =====================
+# Outputs
+# =====================
+*.mp4
+*.MOV
+*.avi
+*.jpg
+*.png
+
+# =====================
+# IDE
+# =====================
+.vscode/
+
+# =====================
+# Python cache
+# =====================
+__pycache__/
+*.pyc

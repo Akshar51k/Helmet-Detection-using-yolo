@@ -1,0 +1,7 @@
+path: c:\Users\Admin\Desktop\minor\frames_output
+train: C:/Users/Admin/Desktop/minor/yolo_dataset/train/images
+val: C:/Users/Admin/Desktop/minor/yolo_dataset/train/images   # TEMP until you add validation set
+test: C:/Users/Admin/Desktop/minor/yolo_dataset/train/images  # TEMP until you add test set
+
+nc: 2
+names: ['person', 'helmet']
